@@ -1,0 +1,19 @@
+{
+  "scope": "announced-meal reference only, not a closed-loop comparison",
+  "start_virtual_clock": "2024-01-01T00:00:00",
+  "base_seed": 49369219,
+  "subject_groups_in_seed_order": ["adult", "adolescent", "child"],
+  "subjects_per_group": 10,
+  "days_per_subject": 14,
+  "meal_anchors_hour": [8, 13, 19],
+  "meal_anchors_virtual_grams": [45, 60, 55],
+  "uniform_integer_meal_clock_jitter_minutes": 30,
+  "uniform_integer_meal_size_jitter_virtual_grams": 12,
+  "meal_grid": "floor to the installed virtual Dexcom sample step",
+  "arm": "simglucose BBController with exact current-interval meal announcements",
+  "sample_period": "read from the virtual Dexcom model",
+  "score_from": "first finished simulator interval",
+  "calibration_or_model_selection": false,
+  "time_varying_sensitivity_perturbations": false,
+  "faults_injected": false
+}

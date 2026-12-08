@@ -1,0 +1,93 @@
+{
+  "arm": "upstream BBController with exact current-interval meal announcements",
+  "intended_use": "Offline virtual profile reference only; not a dose or efficacy claim",
+  "limitations": [
+    "No candidate MPC, no paired arms, no physiology drift or faults",
+    "Equal-step sample fractions, not continuous first passage estimates",
+    "No selection or tuning from this reference"
+  ],
+  "runs": [
+    {
+      "cgm": {
+        "cv_pct": 9.36597392,
+        "samples": 160,
+        "tar_gt180_pct": 0.0,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 100.0
+      },
+      "latent_sensor_compartment": {
+        "cv_pct": 0.00168579,
+        "samples": 160,
+        "tar_gt180_pct": 0.0,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 100.0
+      },
+      "recorded_minutes": 480,
+      "requested_minutes": 480,
+      "sample_minutes": 3,
+      "scored_trace_sha256": "407d3d31add8a05a890b12fbc75916c605e414875396f532bbcb64a634958349",
+      "seed": 49369220,
+      "stop_reason": null,
+      "tape_meals": 0,
+      "tape_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "virtual_profile": "adult#001"
+    },
+    {
+      "cgm": {
+        "cv_pct": 10.57518592,
+        "samples": 160,
+        "tar_gt180_pct": 7.5,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 92.5
+      },
+      "latent_sensor_compartment": {
+        "cv_pct": 0.00302453,
+        "samples": 160,
+        "tar_gt180_pct": 0.0,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 100.0
+      },
+      "recorded_minutes": 480,
+      "requested_minutes": 480,
+      "sample_minutes": 3,
+      "scored_trace_sha256": "354204f80798e82feadceabd4408b33f6d48ee452f2f0c3bfc2c2645d1dffde8",
+      "seed": 49370220,
+      "stop_reason": null,
+      "tape_meals": 0,
+      "tape_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "virtual_profile": "adolescent#001"
+    },
+    {
+      "cgm": {
+        "cv_pct": 8.11828513,
+        "samples": 160,
+        "tar_gt180_pct": 0.0,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 100.0
+      },
+      "latent_sensor_compartment": {
+        "cv_pct": 0.12018772,
+        "samples": 160,
+        "tar_gt180_pct": 0.0,
+        "tbr_lt54_pct": 0.0,
+        "tbr_lt70_pct": 0.0,
+        "tir_70_180_pct": 100.0
+      },
+      "recorded_minutes": 480,
+      "requested_minutes": 480,
+      "sample_minutes": 3,
+      "scored_trace_sha256": "319d95c1fc9ccbe69e0394c6e4fb10a9286151d4d8e5a29bd91975431d07125c",
+      "seed": 49371220,
+      "stop_reason": null,
+      "tape_meals": 1,
+      "tape_sha256": "409fc89837bcc70532d49116e5fc1143a90818f639e5513754a0c72f3128a139",
+      "virtual_profile": "child#001"
+    }
+  ],
+  "upstream": "0.2.11"
+}
